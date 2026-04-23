@@ -1,4 +1,4 @@
-# hell o-git-github - Merge
+# hell o-git-github - Merge branch
 
 # h1 
 1. item
